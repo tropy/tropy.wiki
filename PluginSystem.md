@@ -1,5 +1,3 @@
-# Plugin System
-
 Tropy has recently been extended to support custom functionality via a plugin system.
 
 Users can write plugins, which are essentially JavaScript packages that follow a specified convention.
@@ -54,10 +52,10 @@ Each instance is defined by an object that looks like this:
 
 ```json
 {
-  plugin: 'plugin-name',
-  name: 'My Plugin',
-  options: {
-    ...
+  "plugin": "plugin-name",
+  "name": "My Plugin",
+  "options": {
+    "some": "option"
   }
 }
 ```
@@ -72,16 +70,16 @@ files directly.
 
 ```js
 {
-  logger: (args) => ...
-  require: (package) => ...
+  logger: (args) => {},
+  require: (packageName) => {}
 }
 ```
-The `[logger](https://github.com/tropy/tropy/blob/master/src/common/log.js#L97-L108)`
+The [logger](https://github.com/tropy/tropy/blob/master/src/common/log.js#L97-L108)
 object contains methods like `verbose` or `info`, useful for debugging and writing to Tropy's
 log files.
 
 `require` is used like the built-in `require`, it is needed to require packages that Tropy uses
-(see [package.json](https://github.com/tropy/tropy/blob/master/package.json)),
+(see [package.json](https://github.com/tropy/tropy/blob/master/package.json#L81-L130)),
 e.g. `bluebird` or `jsonld` - so your package does not need to bundle those dependencies.
 
 ## Runtime
@@ -98,8 +96,12 @@ need to restart.
 ## Installation
 
 Users are currently required to install a plugin via the _Help_ menu in Tropy. This will extract the
-archive into the distribution directory. Following installation, usually some configuration steps are
-required.
+archive into the `<plugin-name>` directory. After installation, users might need to edit the
+`config.json` file for plugin-specific configuration options.
+
+Another option is to navigate to the `plugins` folder and install a plugin via npm, if it is an npm package:
+
+    npm install <tropy-plugin>
 
 ## Dependencies
 
