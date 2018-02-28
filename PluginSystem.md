@@ -32,7 +32,7 @@ class Plugin {
   }
 }
 
-module exports = Plugin
+module.exports = Plugin
 ```
 
 The `config` parameter receives the plugin's configuration object,
