@@ -86,21 +86,12 @@ following:
 const { logger } = this.context
 logger.info('Exporting items to CSV...')
 
-const jsonld = this.context.require('jsonld').promises
-const writeStream = this.context.require('fs')
-  .createWriteStream(this.config.output)
+const writeStream = require('fs').createWriteStream(this.config.output)
 
-// loop though the items
-data = await jsonld.expand(data)
-for (let grouped of data) {
-  const { '@graph': graph } = grouped
-  for (let item of graph) {
+for (let items of data) {
+  for (let item of items['@graph']) {
     try {
-      const _title = item['http://purl.org/dc/elements/1.1/title']
-      const title = _title && _title[0]['@value']
-      const photos = item['https://tropy.org/v1/tropy#photo']
-      const path = photos && photos[0]['@list'][0]['https://tropy.org/v1/tropy#path'][0]['@value']
-      writeStream.write(`"${title}","${path}"\n`)
+      writeStream.write(`"${item.title}","${item.photos[0]path}"\n`)
     } catch (e) {
       logger.error(e.message)
     }
