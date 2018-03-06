@@ -24,6 +24,7 @@ init` and answer the prompts to create the same.
 ```js
 {
   "name": "csv-export",
+  "main": "index.js",
   "hooks": {
     "export": true
   }
