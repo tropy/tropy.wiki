@@ -92,7 +92,7 @@ const writeStream = require('fs').createWriteStream(this.config.output)
 for (let items of data) {
   for (let item of items['@graph']) {
     try {
-      writeStream.write(`"${item.title}","${item.photos[0]path}"\n`)
+      writeStream.write(`"${item.title}","${item.photo[0].path}"\n`)
     } catch (e) {
       logger.error(e.message)
     }
