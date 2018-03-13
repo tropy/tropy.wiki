@@ -1,7 +1,7 @@
 This tutorial will help you learn how to write a simple CSV export plugin.
 
-Our plugin will export only an item's title, as well as the location of it's
-first photo. It is not meant to be comprehensive, but an illustration for
+Our plugin will export only an item's title, as well as the location of its
+first photo. It is not meant to be comprehensive, but only an illustration for
 writing Tropy plugins.
 
 No knowledge of the command line is required to write a Tropy plugin, though
@@ -53,7 +53,7 @@ errors.
 
 ## Connecting to Tropy
 
-Through the menu, open the _Help -> Show Plugins Folder_, and note the location.
+Through the Tropy menu, go to the _Help -> Show Plugins Folder_, and note the location.
 You can either place your `csv-export` folder there, or symlink it:
 
     cd ~/Library/Application\ Support/Tropy/plugins
@@ -79,7 +79,7 @@ has been populated with an _Export to CSV_ entry.
 
 ## Export function
 
-For now, the plugin does not do anything, lets add the functionality next. Open
+Since the plugin does not yet do anything, let's add some functionality next. Open
 `csv-export/index.js` and change the contents of the _export_ function to the
 following:
 
@@ -125,6 +125,6 @@ _project.log_ file in the Tropy logs folder.
 
 ## Distributing
 
-When you are ready to share the plugin with your users, simple compress it's
+When you are ready to share the plugin with other users, simply compress its
 files into a zip archive named `csv-export.zip`. Users can then install this
-files though the Tropy main menu.
+files though the Tropy menu at _Help -> Install Plugin..._.
