@@ -10,7 +10,7 @@ how it works.
 
 ## Setup
 
-To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the location. You will be creating additional files within this folder.
+To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the location. You will be creating additional files and folders within this folder.
 
 In the `plugins` folder, create a new folder called `csv-export`.
 
