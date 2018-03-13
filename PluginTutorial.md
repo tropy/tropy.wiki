@@ -12,11 +12,10 @@ how it works.
 
 To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the location. You will be creating additional files within this folder.
 
-In the `plugins` folder, create a new folder called `csv-export.`
+In the `plugins` folder, create a new folder called `csv-export`.
 
 
-In a text editor, create a file named `package.json` and save it to the `csv-export` folder. Then add this content to the file and save.
-
+In a text editor, create a file named `package.json` in the `csv-export` folder, and add the following content.
 ```js
 {
   "name": "csv-export",
@@ -27,7 +26,7 @@ In a text editor, create a file named `package.json` and save it to the `csv-exp
 }
 ```
 
-Next, create a file named `index.js` in the `csv-export` folder, with the following content.
+Next, create a file named `index.js` in the `csv-export` folder, and add the following content.
 
 ```js
 class Plugin {
