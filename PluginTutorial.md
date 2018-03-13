@@ -43,8 +43,7 @@ class Plugin {
 module.exports = Plugin
 ```
 
-If you have installed Node, running the file with `node .` should return without
-errors.
+If you have Node installed, you should be able to run the command `node .` from within the `csv-export` folder without generating errors.
 
 ## Connecting to Tropy
 
