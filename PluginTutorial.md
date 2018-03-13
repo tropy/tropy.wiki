@@ -4,7 +4,6 @@ Our plugin will export only an item's title, as well as the location of its
 first photo. It is not meant to be comprehensive, but only an illustration for
 writing Tropy plugins.
 
-Some familiarity with the command line is required to write a Tropy plugin.
 
 Please refer to the [Plugin system](PluginSystem) page, if you need details on
 how it works.
@@ -12,16 +11,11 @@ how it works.
 ## Setup
 
 To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the location. 
-Navigate to that location in a command-line interface. 
 
-Now execute these commands.
-
-    mkdir csv-export
-    cd csv-export
+In the `plugins` folder, create a new folder called `csv-export.`
 
 
-In a text editor, create a file named `package.json` with the following content. Alternatively, use `npm
-init` and answer the prompts to create the same.
+In a text editor, create a file named `package.json` and save it to the `csv-export` folder. Then add this content to the file and save.
 
 ```js
 {
@@ -33,7 +27,7 @@ init` and answer the prompts to create the same.
 }
 ```
 
-Next, create a file named `index.js`, with the following content.
+Next, create a file named `index.js` in the `csv-export` folder, with the following content.
 
 ```js
 class Plugin {
@@ -105,6 +99,8 @@ for the changes to take effect.
 
 The complete code for the `index.js` file can be found
 [here](https://gist.github.com/styts/01055fd5fb1b36a52547e30cab31a28d).
+
+
 
 ## Debugging
 
