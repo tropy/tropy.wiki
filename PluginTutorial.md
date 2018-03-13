@@ -12,13 +12,15 @@ how it works.
 ## Setup
 
 To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the location. 
-Then navigate to that location in a command-line interface. 
+Navigate to that location in a command-line interface. 
+
 Now execute these commands.
 
-    mkdir csv-export
+    ```mkdir csv-export
     cd csv-export
+```
 
-Create a file named `package.json` with the following content. Alternatively, use `npm
+In a text editor, create a file named `package.json` with the following content. Alternatively, use `npm
 init` and answer the prompts to create the same.
 
 ```js
