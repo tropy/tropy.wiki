@@ -4,21 +4,19 @@ Our plugin will export only an item's title, as well as the location of its
 first photo. It is not meant to be comprehensive, but only an illustration for
 writing Tropy plugins.
 
-No knowledge of the command line is required to write a Tropy plugin, though
-some basics are recommended.
+Some familiarity with the command line is required to write a Tropy plugin.
 
 Please refer to the [Plugin system](PluginSystem) page, if you need details on
 how it works.
 
 ## Setup
 
-To begin, create a folder, for the purpose of this tutorial, in your home
-directory.
+To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the location. Then navigate to that location in a command-line interface. Then execute these commands.
 
-    mkdir ~/csv-export
-    cd !$
+    mkdir csv-export
+    cd csv-export
 
-Create a `package.json` with the following content. Alternatively, use `npm
+Create a file named `package.json` with the following content. Alternatively, use `npm
 init` and answer the prompts to create the same.
 
 ```js
@@ -31,7 +29,7 @@ init` and answer the prompts to create the same.
 }
 ```
 
-Create an `index.js` file, with the following content.
+Next, create a file named `index.js`, with the following content.
 
 ```js
 class Plugin {
@@ -53,11 +51,7 @@ errors.
 
 ## Connecting to Tropy
 
-Through the Tropy menu, go to the _Help -> Show Plugins Folder_, and note the location.
-You can either place your `csv-export` folder there, or symlink it:
-
-    cd ~/Library/Application\ Support/Tropy/plugins
-    ln -s ~/csv-export 
+Now return to the `plugins` folder.
 
 Open the `config.json` file in the plugins folder. If this is your first plugin,
 it will contain an empty array: `[]`. Add the following between the square
@@ -110,10 +104,10 @@ The complete code for the `index.js` file can be found
 
 ## Debugging
 
-Tick _Tropy -> Preferences -> Global -> Enable Developer Mode_ checkbox to
+Tick _Tropy > Preferences > Global > Enable Developer Mode_ checkbox to
 enable the _Developer_ menu.
 
-A new menu entry _Developer -> Toggle Developer Tools_ will show the Chrome
+A new menu entry _Developer > Toggle Developer Tools_ will show the Chrome
 DevTools.
 
 You can now include `debugger` somewhere in your code, and execution will pause,
@@ -127,4 +121,4 @@ _project.log_ file in the Tropy logs folder.
 
 When you are ready to share the plugin with other users, simply compress its
 files into a zip archive named `csv-export.zip`. Users can then install this
-file though the Tropy menu at _Help -> Install Plugin..._.
+file though the Tropy menu at _Help > Install Plugin..._.
