@@ -16,9 +16,9 @@ Navigate to that location in a command-line interface.
 
 Now execute these commands.
 
-    ```mkdir csv-export
+    mkdir csv-export
     cd csv-export
-```
+
 
 In a text editor, create a file named `package.json` with the following content. Alternatively, use `npm
 init` and answer the prompts to create the same.
