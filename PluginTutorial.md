@@ -127,4 +127,4 @@ _project.log_ file in the Tropy logs folder.
 
 When you are ready to share the plugin with other users, simply compress its
 files into a zip archive named `csv-export.zip`. Users can then install this
-files though the Tropy menu at _Help -> Install Plugin..._.
+file though the Tropy menu at _Help -> Install Plugin..._.
