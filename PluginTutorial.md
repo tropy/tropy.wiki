@@ -116,6 +116,10 @@ Alternatively, your plugin constructor receives a context - if you save it to
 _this_, you can later use `this.context.logger('message')` to write to the
 _project.log_ file in the Tropy logs folder.
 
+If you want to add more fields to the csv output, but don't know exactly what
+they are called, you can inspect an item by copying it from Tropy and pasting
+into a text editor.
+
 ## Distributing
 
 When you are ready to share the plugin with other users, simply compress its
