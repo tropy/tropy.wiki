@@ -4,19 +4,20 @@ Our plugin will export only an item's title, as well as the location of its
 first photo. It is not meant to be comprehensive, but only an illustration for
 writing Tropy plugins.
 
-
 Please refer to the [Plugin system](PluginSystem) page, if you need details on
 how it works.
 
 ## Setup
 
-To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the location. You will be creating additional files and folders within this folder.
+To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the
+location. You will be creating additional files and folders within this folder.
 
 In the `plugins` folder, create a new folder called `csv-export`.
 
+In a text editor, create a file named `package.json` in the `csv-export` folder,
+and add the following content.
 
-In a text editor, create a file named `package.json` in the `csv-export` folder, and add the following content.
-```js
+```json
 {
   "name": "csv-export",
   "main": "index.js",
@@ -26,7 +27,8 @@ In a text editor, create a file named `package.json` in the `csv-export` folder,
 }
 ```
 
-Next, create a file named `index.js` in the `csv-export` folder, and add the following content.
+Next, create a file named `index.js` in the `csv-export` folder, and add the
+following content.
 
 ```js
 class Plugin {
@@ -43,7 +45,8 @@ class Plugin {
 module.exports = Plugin
 ```
 
-If you have Node installed, you should be able to run the command `node .` from within the `csv-export` folder without generating errors.
+If you have Node installed, you should be able to run the command `node .` from
+within the `csv-export` folder without generating errors.
 
 ## Connecting to Tropy
 
@@ -98,8 +101,6 @@ for the changes to take effect.
 The complete code for the `index.js` file can be found
 [here](https://gist.github.com/styts/01055fd5fb1b36a52547e30cab31a28d).
 
-
-
 ## Debugging
 
 Tick _Tropy > Preferences > Global > Enable Developer Mode_ checkbox to
@@ -119,4 +120,4 @@ _project.log_ file in the Tropy logs folder.
 
 When you are ready to share the plugin with other users, simply compress its
 files into a zip archive named `csv-export.zip`. Users can then install this
-file though the Tropy menu at _Help > Install Plugin..._.
+file through the Tropy menu at _Help > Install Plugin..._.
