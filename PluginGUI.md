@@ -1,7 +1,7 @@
 Your plugin is likely to need some user-defined configuration options.
 
 Although it is possible to have the user edit the config.json file directly,
-Tropy plugins can define fields that are editable via the *Plugins* preference
+Tropy plugins can define fields that are editable via the **Plugins** preference
 pane. The pane will additionally display the following `package.json` fields:
 
 * name
@@ -9,8 +9,12 @@ pane. The pane will additionally display the following `package.json` fields:
 * description
 * repository
 * homepage
+* label (if not set, the GUI will display the package name)
 
-Fields are to be defined in an `options` array.
+Their format is described in the [npm package.json
+documentation](https://docs.npmjs.com/files/package.json).
+
+Fields for the GUI controls are defined in an `options` array:
 
 ```js
 "options": [
@@ -23,21 +27,21 @@ Fields are to be defined in an `options` array.
 ]
 ```
 
-**field**
-In the above example, your plugin constructor will receive a `config` parameter with `fileName` set to what the user has specified.
+#### field
+In the above example, your plugin constructor will receive a `config` parameter
+with `fileName` set to what the user has specified.
 
-**type**
-By default, the 'type' value is 'string' and can be omitted. When set to 'boolean', it will display a checkbox.
+#### type
+By default, the 'type' value is 'string' and can be omitted. When set to
+'boolean', it will display a checkbox.
 
-**default**
+#### default
 The default value that the GUI controls will present.
 
-**label**
+#### label
 A mandatory text denoting the control element
 
-**hint**
+#### hint
 An optional text that is displayed when the cursor hovers over the label
 
----
-
-[[https://github.com/tropy/tropy.wiki/blob/master/PluginGUI.png]]
+[[PluginGUI.png]]
