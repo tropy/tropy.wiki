@@ -106,3 +106,7 @@ in the export context menu for selected items.
 ## Dependencies
 
 Plugins can come with their own dependencies, defined in `package.json`.
+Dependencies that are not shipped with Tropy, need to be bundled with your
+plugin using a module bundler, e.g. _rollup.js_. See
+[tropy-archive](https://github.com/tropy/tropy-archive) plugin for an example of
+how to achieve that.
