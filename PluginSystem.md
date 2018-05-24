@@ -95,13 +95,13 @@ need to restart.
 
 ## Installation
 
-Users are currently required to install a plugin via the _Help_ menu in Tropy. This will extract the
-archive into the `<plugin-name>` directory. After installation, users might need to edit the
-`config.json` file for plugin-specific configuration options.
-
-Another option is to navigate to the `plugins` folder and install a plugin via npm, if it is an npm package:
-
-    npm install <tropy-plugin>
+Open the Preferences window and navigate to the _Plugins_ pane. Click the
+_Install Plugin_ button in the footer and navigate to the archive file of the
+plugin. Tropy will extract the archive into the `<plugin-name>` directory and a
+new entry in the list of plugins will appear. Click the _enable_ button and fill
+in the configuration options. After closing the preferences dialog, the plugin
+functionality will be activated. If it is an export plugin, an entry will appear
+in the export context menu for selected items.
 
 ## Dependencies
 
