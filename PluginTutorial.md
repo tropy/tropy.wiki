@@ -12,14 +12,14 @@ how it works.
 To begin, go to the _Help > Show Plugins Folder_ in the Tropy menu, and note the
 location. You will be creating additional files and folders within this folder.
 
-In the `plugins` folder, create a new folder called `csv-export`.
+In the `plugins` folder, create a new folder called `tropy-csv`.
 
-In a text editor, create a file named `package.json` in the `csv-export` folder,
+In a text editor, create a file named `package.json` in the `tropy-csv` folder,
 and add the following content.
 
 ```json
 {
-  "name": "csv-export",
+  "name": "tropy-csv",
   "main": "index.js",
   "hooks": {
     "export": true
@@ -27,7 +27,7 @@ and add the following content.
 }
 ```
 
-Next, create a file named `index.js` in the `csv-export` folder, and add the
+Next, create a file named `index.js` in the `tropy-csv` folder, and add the
 following content.
 
 ```js
@@ -46,7 +46,7 @@ module.exports = Plugin
 ```
 
 If you have Node installed, you should be able to run the command `node .` from
-within the `csv-export` folder without generating errors.
+within the `tropy-csv` folder without generating errors.
 
 ## Connecting to Tropy
 
@@ -58,7 +58,7 @@ brackets:
 
 ```js
 {
-  "plugin": "csv-export",
+  "plugin": "tropy-csv",
   "name": "Export to CSV",
   "options": {
     "output": "/path/to/items.csv"
@@ -66,14 +66,14 @@ brackets:
 }
 ```
 
-If the `csv-export` folder and `config.json` file are both in your plugins
+If the `tropy-csv` folder and `config.json` file are both in your plugins
 folder, Tropy should pick up the change - you will notice, that the context menu
 has been populated with an _Export to CSV_ entry.
 
 ## Export function
 
 Since the plugin does not yet do anything, let's add some functionality next. Open
-`csv-export/index.js` and change the contents of the _export_ function to the
+`tropy-csv/index.js` and change the contents of the _export_ function to the
 following:
 
 ```js
@@ -123,5 +123,5 @@ into a text editor.
 ## Distributing
 
 When you are ready to share the plugin with other users, simply compress its
-files into a zip archive named `csv-export.zip`. Users can then install this
-file through the Tropy menu at _Help > Install Plugin..._.
+files into a zip archive named `tropy-csv.zip`. Users can then install this
+file from Tropy's plugin preferences pane.
